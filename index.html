@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbearia Alpha</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Barbearia Alpha</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="hero">
+    <img class="logo" src="img/logo2.webp" alt="Corte masculino na barbearia">
+
+    <h2>Estilo, atitude e confiança</h2>
+    <p>Cortes modernos e barba na régua</p>
+    <a href="https://wa.me/5500000000000" target="_blank" class="btn">
+      Agendar pelo WhatsApp
+    </a>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+
+    <div class="cards">
+        
+        <div class="card">
+          <img  class="logoServicos" src="img/cabelo.jpg" alt="Corte masculino na barbearia">
+        <h3>Corte Masculino</h3>
+        <p>R$ 40,00</p>
+      </div>
+
+      <div class="card">
+        <img class="logoServicos" src="img/barba.jpg" alt="Corte masculino na barbearia">
+
+        <h3>Barba</h3>
+        <p>R$ 30,00</p>
+      </div>
+
+      <div class="card">
+        <img class="logoServicos" src="img/cabelo3.jpg" alt="Corte masculino na barbearia">
+
+        <h3>Corte + Barba</h3>
+        <p>R$ 60,00</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato">
+    <h2>Fale Conosco</h2>
+
+    <form id="formContato">
+      <input type="text" placeholder="Seu nome" required />
+      <input type="email" placeholder="Seu e-mail" required />
+      <textarea placeholder="Mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <p class="msg"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Barbearia Alpha</p>
+  </footer>
+
+  <script src="./scripts.js"></script>
+</body>
+</html>
